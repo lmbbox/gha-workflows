@@ -280,7 +280,7 @@ jobs:
 
       - name: Post PR Comment
         if: github.event_name == 'pull_request'
-        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # ratchet:marocchino/sticky-pull-request-comment@v4.0.0
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # ratchet:marocchino/sticky-pull-request-comment@v4.0.2
         with:
           header: hcl-${{ inputs.working-directory }}
           path: ${{ runner.temp }}/pr-comment.md
@@ -374,7 +374,7 @@ jobs:
 
       - name: Post PR Comment
         if: github.event_name == 'pull_request'
-        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # ratchet:marocchino/sticky-pull-request-comment@v4.0.0
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # ratchet:marocchino/sticky-pull-request-comment@v4.0.2
         with:
           header: terragrunt-${{ inputs.working-directory }}
           path: ${{ runner.temp }}/pr-comment.md
